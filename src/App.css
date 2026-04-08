@@ -1,0 +1,146 @@
+/* Background styling - Keep the soft blue & dots */
+.main-wrapper {
+  background-color: #e0f7fa;
+  background-image: radial-gradient(#80deea 1px, transparent 1px);
+  background-size: 20px 20px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* The Game Box - INCREASED size to fit everything */
+.game-card {
+  background: white;
+  padding: 35px;
+  border-radius: 40px;
+  box-shadow: 0 15px 0px #b2ebf2;
+  border: 8px solid #ffffff;
+  text-align: center;
+  width: 500px; /* Made wider for extra features */
+}
+
+.title {
+  color: #00838f;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+/* NEW: Round Tracker */
+.round-tag {
+  background: #e1f5fe;
+  color: #0288d1;
+  display: inline-block;
+  padding: 4px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Score Area */
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f8e9;
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+}
+
+.label { font-size: 0.7rem; color: #9ccc65; font-weight: bold; }
+.number { font-size: 2rem; color: #33691e; }
+.divider { font-size: 2rem; margin: 0 20px; color: #dce775; }
+
+/* NEW: Winner Message Style */
+.message-display {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ec407a;
+  height: 30px; 
+  margin: 10px 0;
+}
+
+/* Battle Visuals - TWEAKED to fit "SCISSOR" */
+.battle-field {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.move-icon {
+  font-size: 1rem;
+  background: #fff9c4;
+  width: 130px;  /* Made wider */
+  height: 80px;  /* Made slightly shorter for a "pill" look */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25px; /* More of a rounded box than a circle */
+  border: 4px dashed #fbc02d;
+  font-weight: bold;
+}
+
+.vs-circle {
+  background: #ff8a65;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Buttons */
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  padding: 15px 10px;
+  border-radius: 15px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  flex: 1;
+}
+
+.rock { background: #ec407a; box-shadow: 0 5px 0 #ad1457; }
+.paper { background: #42a5f5; box-shadow: 0 5px 0 #1565c0; }
+.scissor { background: #66bb6a; box-shadow: 0 5px 0 #2e7d32; }
+
+.btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+/* NEW: Reset Button Style (Cuter than a plain link) */
+.reset-btn {
+  margin-top: 25px;
+  background: #b0bec5;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.reset-btn:hover {
+  background: #90a4ae;
+}
